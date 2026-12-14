@@ -29,6 +29,11 @@
         android:forceQueryable="true"
         android:defaultToDeviceProtectedStorage="true"
         android:directBootAware="true">
+      <activity
+          android:name=".CellBroadcastListActivity"
+          android:directBootAware="false"
+          android:exported="true"
+          android:theme="@android:style/Theme.NoDisplay" />
       <provider
           android:name="LegacyCellBroadcastContentProvider"
           android:authorities="cellbroadcast-legacy"
